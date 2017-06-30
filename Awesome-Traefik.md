@@ -1,0 +1,27 @@
+# Awesome Traefik
+
+![logo](https://traefik.io/traefik.logo.png)
+
+Welcome to Awesome Traefik, a collection of contributions around Traefik.
+This wiki is open to editing by any member of the Traefik community with a Github account.
+
+## Third parties
+
+* Kubernetes Traefik Helm chart: https://github.com/kubernetes/charts/tree/master/stable/traefik
+* Traefik ARM Docker image: https://github.com/hypriot/rpi-traefik
+* Ansible role for Traefik: https://github.com/kibatic/ansible-traefik
+* Chef cookbook for traefik: https://github.com/redguide/traefik
+
+## Blog posts
+
+* Traefik & Docker — reverse proxy and much much more: https://medium.com/@lukastosic/traefik-docker-reverse-proxy-and-much-much-more-a39b24b9d959
+* Traefik as a dynamic reverse proxy for Docker Swarm: http://jmkhael.io/traefik-as-a-dynamic-reverse-proxy-for-docker-swarm
+* Enabling HTTPS termination in Traefik: http://niels.nu/blog/2017/traefik-https-letsencrypt.html
+* How to run encrypted Windows websites with Docker and Traefik: https://stefanscherer.github.io/how-to-run-encrypted-windows-websites-with-docker-and-traefik/ 
+* Kubernetes, Ingress controllers and Traefik: https://hackernoon.com/kubernetes-ingress-controllers-and-traefik-a32648a4ae95
+* 
+
+## Goodies
+
+* Traefik stickers: https://www.stickermule.com/marketplace/13294-traefik
+* Traefik tee-shirt: https://teespring.com/traefik
