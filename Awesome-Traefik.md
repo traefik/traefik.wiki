@@ -19,7 +19,6 @@ This wiki is open to editing by any member of the Traefik community with a Githu
 * Enabling HTTPS termination in Traefik: http://niels.nu/blog/2017/traefik-https-letsencrypt.html
 * How to run encrypted Windows websites with Docker and Traefik: https://stefanscherer.github.io/how-to-run-encrypted-windows-websites-with-docker-and-traefik/ 
 * Kubernetes, Ingress controllers and Traefik: https://hackernoon.com/kubernetes-ingress-controllers-and-traefik-a32648a4ae95
-* 
 
 ## Goodies
 
