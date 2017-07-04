@@ -5,6 +5,11 @@
 Welcome to Awesome Traefik, a collection of contributions around Traefik.
 This wiki is open to editing by any member of the Traefik community with a Github account.
 
+## Tutorials
+
+* Katacoda: https://www.katacoda.com/courses/traefik/deploy-load-balancer
+* Play with Docker: http://training.play-with-docker.com/traefik-load-balancing
+
 ## Third parties
 
 * Kubernetes Traefik Helm chart: https://github.com/kubernetes/charts/tree/master/stable/traefik
