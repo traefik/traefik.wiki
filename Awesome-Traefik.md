@@ -27,6 +27,7 @@ This wiki is open to editing by any member of the Traefik community with a Githu
 * [TR] Traefik Proxy Temelleri (Fundamentals of Traefik Proxy): https://www.gurayyildirim.com.tr/traefik-proxy-temelleri-1288.html
 * Using Traefik with TLS on Kubernetes: https://medium.com/@patrickeasters/using-traefik-with-tls-on-kubernetes-cb67fb43a948
 * Using Traefik with Rancher Cattle: http://rancher.com/setting-up-traefik-as-a-dynamically-configured-proxy-and-load-balancer
+* Dockerizing GitLab Review Apps: https://about.gitlab.com/2017/07/11/dockerizing-review-apps/
 
 ## Goodies
 
