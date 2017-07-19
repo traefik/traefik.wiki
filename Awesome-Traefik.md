@@ -15,7 +15,8 @@ This wiki is open to editing by any member of the Traefik community with a Githu
 * Kubernetes Traefik Helm chart: https://github.com/kubernetes/charts/tree/master/stable/traefik
 * Traefik ARM Docker image: https://github.com/hypriot/rpi-traefik
 * Ansible role for Traefik: https://github.com/kibatic/ansible-traefik
-* Chef cookbook for traefik: https://github.com/redguide/traefik
+* Chef cookbook for Traefik: https://github.com/redguide/traefik
+* Puppet module for Traefik: https://github.com/praekeltfoundation/puppet-traefik
 
 ## Blog posts
 
@@ -32,4 +33,4 @@ This wiki is open to editing by any member of the Traefik community with a Githu
 ## Goodies
 
 * Traefik stickers: https://www.stickermule.com/marketplace/13294-traefik
-* Traefik tee-shirt: https://teespring.com/traefik
+* Traefik t-shirt: https://teespring.com/traefik
