@@ -10,6 +10,12 @@ This wiki is open to editing by any member of the Traefik community with a Githu
 * Katacoda: https://www.katacoda.com/courses/traefik/deploy-load-balancer
 * Play with Docker: http://training.play-with-docker.com/traefik-load-balancing
 
+## Videos
+
+* [EN] 5m talk given by [Emile Vauge](https://github.com/emilevauge) at [GopherCon 2017](https://gophercon.com): https://www.youtube.com/watch?v=RgudiksfL-k
+* [EN] 30m talk given by [Ed Robinson](https://github.com/errm) at [ContainerCamp 2016](https://container.camp): https://www.youtube.com/watch?v=aFtpIShV60I
+* [FR] 45m talk given by [Emile Vauge](https://github.com/emilevauge) at [Paris Container Day 2017](https://http://paris-container-day.fr/): https://www.youtube.com/watch?v=mCfOfCnDwuQ
+
 ## Third parties
 
 * Kubernetes Traefik Helm chart: https://github.com/kubernetes/charts/tree/master/stable/traefik
