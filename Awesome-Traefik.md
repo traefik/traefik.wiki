@@ -26,6 +26,7 @@ This wiki is open to editing by any member of the Traefik community with a Githu
 
 ## Blog posts
 
+* How to Monitor a Traefik Reverse Proxy with Prometheus: https://www.brianchristner.io/how-to-monitor-traefik-reverse-proxy-with-prometheus/amp/
 * How to run Træfik as a non-root user ? Part 1: https://medium.com/@zepouet/how-to-run-tr%C3%A6fik-as-non-privileged-user-4a824bc5cc0
 * Traefik & Docker — reverse proxy and much much more: https://medium.com/@lukastosic/traefik-docker-reverse-proxy-and-much-much-more-a39b24b9d959
 * Traefik as a dynamic reverse proxy for Docker Swarm: http://jmkhael.io/traefik-as-a-dynamic-reverse-proxy-for-docker-swarm
