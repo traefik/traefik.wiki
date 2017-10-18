@@ -18,7 +18,6 @@ This wiki is open to editing by any member of the Traefik community with a Githu
 
 ## Third parties
 
-* Getting started with Traefik and Kubernetes using Azure Container Service: http://hypernephelist.com/2017/10/17/getting-started-with-traefik-and-k8s-using-acs.html?utm_content=buffer424e7&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
 * Kubernetes Traefik Helm chart: https://github.com/kubernetes/charts/tree/master/stable/traefik
 * Traefik ARM Docker image: https://github.com/hypriot/rpi-traefik
 * Ansible role for Traefik: https://github.com/kibatic/ansible-traefik
@@ -27,6 +26,7 @@ This wiki is open to editing by any member of the Traefik community with a Githu
 
 ## Blog posts
 
+* Getting started with Traefik and Kubernetes using Azure Container Service: http://hypernephelist.com/2017/10/17/getting-started-with-traefik-and-k8s-using-acs.html?utm_content=buffer424e7&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
 * Traefik – The modern reverse proxy: https://blog.codecentric.de/en/2017/09/traefik-modern-reverse-proxy/
 * How to Monitor a Traefik Reverse Proxy with Prometheus: https://www.brianchristner.io/how-to-monitor-traefik-reverse-proxy-with-prometheus/amp/
 * How to run Træfik as a non-root user ? Part 1: https://medium.com/@zepouet/how-to-run-tr%C3%A6fik-as-non-privileged-user-4a824bc5cc0
