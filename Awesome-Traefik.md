@@ -18,6 +18,7 @@ This wiki is open to editing by any member of the Traefik community with a Githu
 
 ## Third parties
 
+* Getting started with Traefik and Kubernetes using Azure Container Service: http://hypernephelist.com/2017/10/17/getting-started-with-traefik-and-k8s-using-acs.html?utm_content=buffer424e7&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
 * Kubernetes Traefik Helm chart: https://github.com/kubernetes/charts/tree/master/stable/traefik
 * Traefik ARM Docker image: https://github.com/hypriot/rpi-traefik
 * Ansible role for Traefik: https://github.com/kibatic/ansible-traefik
