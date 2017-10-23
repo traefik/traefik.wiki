@@ -23,6 +23,7 @@ This wiki is open to editing by any member of the Traefik community with a Githu
 * Chef cookbook for Traefik: https://github.com/redguide/traefik
 * Puppet module for Traefik: https://github.com/praekeltfoundation/puppet-traefik
 * Brew Formula for Traefik: https://github.com/Homebrew/homebrew-core/blob/master/Formula/traefik.rb
+* Charts for Kubernetes Helm: https://github.com/kubernetes/charts/tree/master/stable/traefik
 
 ## Blog posts
 
