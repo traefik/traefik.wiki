@@ -19,10 +19,10 @@ This wiki is open to editing by any member of the Traefik community with a Githu
 ## Third parties
 
 * Kubernetes Traefik Helm chart: https://github.com/kubernetes/charts/tree/master/stable/traefik
-* Traefik ARM Docker image: https://github.com/hypriot/rpi-traefik
 * Ansible role for Traefik: https://github.com/kibatic/ansible-traefik
 * Chef cookbook for Traefik: https://github.com/redguide/traefik
 * Puppet module for Traefik: https://github.com/praekeltfoundation/puppet-traefik
+* Brew Formula for Traefik: https://github.com/Homebrew/homebrew-core/blob/master/Formula/traefik.rb
 
 ## Blog posts
 
