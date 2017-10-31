@@ -10,6 +10,7 @@ This wiki is open to editing by any member of the Traefik community with a Githu
 * Katacoda: https://www.katacoda.com/courses/traefik/deploy-load-balancer
 * Play with Docker: http://training.play-with-docker.com/traefik-load-balancing
 * DigitalOcean: [How to Use Traefik as a Reverse Proxy for Docker Containers on Ubuntu 16.04](https://www.digitalocean.com/community/tutorials/how-to-use-traefik-as-a-reverse-proxy-for-docker-containers-on-ubuntu-16-04)
+* NETBEARS: [How to deploy a Traefik Load Balancer in AWS to create hosts (FQDN) for development applications launched in ECS based on application name and tags]: https://netbears.com/blog/traefik-cluster-ecs/
 
 ## Videos
 
@@ -40,7 +41,6 @@ This wiki is open to editing by any member of the Traefik community with a Githu
 * Using Traefik with TLS on Kubernetes: https://medium.com/@patrickeasters/using-traefik-with-tls-on-kubernetes-cb67fb43a948
 * Using Traefik with Rancher Cattle: http://rancher.com/setting-up-traefik-as-a-dynamically-configured-proxy-and-load-balancer
 * Dockerizing GitLab Review Apps: https://about.gitlab.com/2017/07/11/dockerizing-review-apps/
-* Traefik Load Balancer for ECS services: https://netbears.com/blog/traefik-cluster-ecs/
 
 ## Goodies
 
