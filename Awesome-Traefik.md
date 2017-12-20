@@ -42,6 +42,7 @@ This wiki is open to editing by any member of the Traefik community with a Githu
 * Using Traefik with TLS on Kubernetes: https://medium.com/@patrickeasters/using-traefik-with-tls-on-kubernetes-cb67fb43a948
 * Using Traefik with Rancher Cattle: http://rancher.com/setting-up-traefik-as-a-dynamically-configured-proxy-and-load-balancer
 * Dockerizing GitLab Review Apps: https://about.gitlab.com/2017/07/11/dockerizing-review-apps/
+* Using Traefik as your load-balancer in Docker Swarm with Let's Encrypt: https://jmaitrehenry.ca/2017/12/15/using-traefik-with-docker-swarm-and-consul-as-your-load-balancer/
 
 ## Goodies
 
