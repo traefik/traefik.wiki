@@ -29,6 +29,8 @@ This wiki is open to editing by any member of the Traefik community with a Githu
 
 ## Blog posts
 
+* Intelligent routing on Service Fabric with Træfik:
+https://blogs.msdn.microsoft.com/azureservicefabric/2018/04/05/intelligent-routing-on-service-fabric-with-traefik/
 * Getting started with Traefik and Kubernetes using Azure Container Service: http://hypernephelist.com/2017/10/17/getting-started-with-traefik-and-k8s-using-acs.html?utm_content=buffer424e7&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
 * Traefik – The modern reverse proxy: https://blog.codecentric.de/en/2017/09/traefik-modern-reverse-proxy/
 * How to Monitor a Traefik Reverse Proxy with Prometheus: https://www.brianchristner.io/how-to-monitor-traefik-reverse-proxy-with-prometheus/amp/
