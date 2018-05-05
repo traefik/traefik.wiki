@@ -46,6 +46,7 @@ https://blogs.msdn.microsoft.com/azureservicefabric/2018/04/05/intelligent-routi
 * Dockerizing GitLab Review Apps: https://about.gitlab.com/2017/07/11/dockerizing-review-apps/
 * Using Traefik as your load-balancer in Docker Swarm with Let's Encrypt: https://jmaitrehenry.ca/2017/12/15/using-traefik-with-docker-swarm-and-consul-as-your-load-balancer/
 * Traefik HA Helm chart with Let's Encrypt on Kubernetes: https://blog.deimos.fr/2018/01/23/traefik-ha-helm-chart-with-le-on-k8s/
+* Deploying multiple Traefik Ingresses with LetsEncrypt HTTPS certificates on Kubernetes: https://medium.com/p/multiple-traefik-ingresses-with-letsencrypt-https-certificates-on-kubernetes-b590550280cf
 
 ## Goodies
 
