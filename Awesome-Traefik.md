@@ -42,6 +42,7 @@ https://blogs.msdn.microsoft.com/azureservicefabric/2018/04/05/intelligent-routi
 * How to run encrypted Windows websites with Docker and Traefik: https://stefanscherer.github.io/how-to-run-encrypted-windows-websites-with-docker-and-traefik/ 
 * Kubernetes, Ingress controllers and Traefik: https://hackernoon.com/kubernetes-ingress-controllers-and-traefik-a32648a4ae95
 * [TR] Traefik Proxy Temelleri (Fundamentals of Traefik Proxy): https://www.gurayyildirim.com.tr/traefik-proxy-temelleri-1288.html
+* [TR] Traefik ile sunucu yük dağılımı (Load balancing) (Server load distribution with Traefik): http://www.salihk.info/traefik-ile-sunucu-yuk-dagilimiload-balancing
 * Using Traefik with TLS on Kubernetes: https://patrickeasters.com/using-traefik-with-tls-on-kubernetes/
 * Using Traefik with Rancher Cattle: http://rancher.com/setting-up-traefik-as-a-dynamically-configured-proxy-and-load-balancer
 * Dockerizing GitLab Review Apps: https://about.gitlab.com/2017/07/11/dockerizing-review-apps/
