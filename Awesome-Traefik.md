@@ -53,6 +53,4 @@ https://blogs.msdn.microsoft.com/azureservicefabric/2018/04/05/intelligent-routi
 * Using Traefik for enabling canary deployments on kubernetes: https://tasdikrahman.me/2018/10/25/canary-deployments-on-AWS-and-kubernetes-using-traefik/
 
 ## Goodies
-
-* Traefik stickers: https://www.stickermule.com/marketplace/13294-traefik
 * Traefik t-shirt: https://teespring.com/traefik
