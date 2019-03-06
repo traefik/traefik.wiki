@@ -1,6 +1,6 @@
 # Awesome Traefik
 
-![logo](https://traefik.io/traefik.logo.png)
+![logo](https://github.com/containous/traefik/raw/master/docs/content/assets/img/traefik.logo.png)
 
 Welcome to Awesome Traefik, a collection of contributions around Traefik.
 This wiki is open to editing by any member of the Traefik community with a Github account.
