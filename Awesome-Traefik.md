@@ -52,6 +52,7 @@ https://blogs.msdn.microsoft.com/azureservicefabric/2018/04/05/intelligent-routi
 * Traefik HA Helm chart with Let's Encrypt on Kubernetes: https://blog.deimos.fr/2018/01/23/traefik-ha-helm-chart-with-le-on-k8s/
 * Deploying multiple Traefik Ingresses with LetsEncrypt HTTPS certificates on Kubernetes: https://medium.com/p/multiple-traefik-ingresses-with-letsencrypt-https-certificates-on-kubernetes-b590550280cf
 * Using Traefik for enabling canary deployments on kubernetes: https://tasdikrahman.me/2018/10/25/canary-deployments-on-AWS-and-kubernetes-using-traefik/
+* Deploying a containerized JupyterHub server with Docker: https://opendreamkit.org/2018/10/17/jupyterhub-docker/
 
 ## Goodies
 * Traefik t-shirt: https://teespring.com/traefik
