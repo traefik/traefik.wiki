@@ -29,6 +29,7 @@ This wiki is open to editing by any member of the Traefik community with a Githu
 * Brew Formula for Traefik: https://github.com/Homebrew/homebrew-core/blob/master/Formula/traefik.rb
 * Automated Kubernetes deployment with Traefik ingress controller: https://github.com/kubenow/KubeNow
 * Docker Swarm mode with Traefik: cluster setup in 20 minutes, tutorials, and configurations: https://dockerswarm.rocks
+* Treafik certs dumper: https://github.com/ldez/traefik-certs-dumper/
 
 ## Blog posts
 
