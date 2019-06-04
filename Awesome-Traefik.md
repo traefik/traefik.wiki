@@ -7,7 +7,7 @@ This wiki is open to editing by any member of the Traefik community with a Githu
 
 ## Tutorials
 
-* Katacoda: https://www.katacoda.com/courses/traefik/deploy-load-balancer
+* Katacoda: [Load Balance Containers using Traefik](https://www.katacoda.com/courses/traefik/deploy-load-balancer)
 * Play with Docker: http://training.play-with-docker.com/traefik-load-balancing
 * DigitalOcean: [How to Use Traefik as a Reverse Proxy for Docker Containers on Ubuntu 16.04](https://www.digitalocean.com/community/tutorials/how-to-use-traefik-as-a-reverse-proxy-for-docker-containers-on-ubuntu-16-04)
 * NETBEARS: [How to deploy a Traefik Load Balancer in AWS to create hosts (FQDN) for development applications launched in ECS based on application name and tags](https://netbears.com/blog/traefik-cluster-ecs/)
@@ -16,9 +16,9 @@ This wiki is open to editing by any member of the Traefik community with a Githu
 
 ## Videos
 
-* [EN] 5m talk given by [Emile Vauge](https://github.com/emilevauge) at [GopherCon 2017](https://gophercon.com): https://www.youtube.com/watch?v=RgudiksfL-k
-* [EN] 30m talk given by [Ed Robinson](https://github.com/errm) at [ContainerCamp 2016](https://container.camp): https://www.youtube.com/watch?v=aFtpIShV60I
-* [FR] 45m talk given by [Emile Vauge](https://github.com/emilevauge) at [Paris Container Day 2017](http://paris-container-day.fr): https://www.youtube.com/watch?v=xL9h8cwUTKM
+* :us: 5m talk given by [Emile Vauge](https://github.com/emilevauge) at [GopherCon 2017](https://gophercon.com): https://www.youtube.com/watch?v=RgudiksfL-k
+* :us: 30m talk given by [Ed Robinson](https://github.com/errm) at [ContainerCamp 2016](https://container.camp): https://www.youtube.com/watch?v=aFtpIShV60I
+* :fr: 45m talk given by [Emile Vauge](https://github.com/emilevauge) at [Paris Container Day 2017](http://paris-container-day.fr): https://www.youtube.com/watch?v=xL9h8cwUTKM
 
 ## Third parties
 
@@ -33,27 +33,26 @@ This wiki is open to editing by any member of the Traefik community with a Githu
 
 ## Blog posts
 
-* Intelligent routing on Service Fabric with Træfik:
-https://blogs.msdn.microsoft.com/azureservicefabric/2018/04/05/intelligent-routing-on-service-fabric-with-traefik/
-* Getting started with Traefik and Kubernetes using Azure Container Service: http://hypernephelist.com/2017/10/17/getting-started-with-traefik-and-k8s-using-acs.html
-* Traefik – The modern reverse proxy: https://blog.codecentric.de/en/2017/09/traefik-modern-reverse-proxy/
-* How to Monitor a Traefik Reverse Proxy with Prometheus: https://www.brianchristner.io/how-to-monitor-traefik-reverse-proxy-with-prometheus/amp/
-* How to run Træfik as a non-root user ? Part 1: https://medium.com/@zepouet/how-to-run-tr%C3%A6fik-as-non-privileged-user-4a824bc5cc0
-* Traefik & Docker — reverse proxy and much much more: https://medium.com/@lukastosic/traefik-docker-reverse-proxy-and-much-much-more-a39b24b9d959
-* Traefik as a dynamic reverse proxy for Docker Swarm: http://jmkhael.io/traefik-as-a-dynamic-reverse-proxy-for-docker-swarm
-* Enabling HTTPS termination in Traefik: http://niels.nu/blog/2017/traefik-https-letsencrypt.html
-* How to run encrypted Windows websites with Docker and Traefik: https://stefanscherer.github.io/how-to-run-encrypted-windows-websites-with-docker-and-traefik/ 
-* Kubernetes, Ingress controllers and Traefik: https://hackernoon.com/kubernetes-ingress-controllers-and-traefik-a32648a4ae95
-* [TR] Traefik Proxy Temelleri (Fundamentals of Traefik Proxy): https://www.gurayyildirim.com.tr/traefik-proxy-temelleri-1288.html
-* [TR] Traefik ile sunucu yük dağılımı (Load balancing) (Server load distribution with Traefik): http://www.salihk.info/traefik-ile-sunucu-yuk-dagilimiload-balancing
-* Using Traefik with TLS on Kubernetes: https://patrickeasters.com/using-traefik-with-tls-on-kubernetes/
-* Using Traefik with Rancher Cattle: http://rancher.com/setting-up-traefik-as-a-dynamically-configured-proxy-and-load-balancer
-* Dockerizing GitLab Review Apps: https://about.gitlab.com/2017/07/11/dockerizing-review-apps/
-* Using Traefik as your load-balancer in Docker Swarm with Let's Encrypt: https://jmaitrehenry.ca/2017/12/15/using-traefik-with-docker-swarm-and-consul-as-your-load-balancer/
-* Traefik HA Helm chart with Let's Encrypt on Kubernetes: https://blog.deimos.fr/2018/01/23/traefik-ha-helm-chart-with-le-on-k8s/
-* Deploying multiple Traefik Ingresses with LetsEncrypt HTTPS certificates on Kubernetes: https://medium.com/p/multiple-traefik-ingresses-with-letsencrypt-https-certificates-on-kubernetes-b590550280cf
-* Using Traefik for enabling canary deployments on kubernetes: https://tasdikrahman.me/2018/10/25/canary-deployments-on-AWS-and-kubernetes-using-traefik/
-* Deploying a containerized JupyterHub server with Docker: https://opendreamkit.org/2018/10/17/jupyterhub-docker/
+* [Intelligent routing on Service Fabric with Træfik](https://blogs.msdn.microsoft.com/azureservicefabric/2018/04/05/intelligent-routing-on-service-fabric-with-traefik/)
+* [Getting started with Traefik and Kubernetes using Azure Container Service](http://hypernephelist.com/2017/10/17/getting-started-with-traefik-and-k8s-using-acs.html)
+* [Traefik – The modern reverse proxy](https://blog.codecentric.de/en/2017/09/traefik-modern-reverse-proxy/)
+* [How to Monitor a Traefik Reverse Proxy with Prometheus](https://www.brianchristner.io/how-to-monitor-traefik-reverse-proxy-with-prometheus/amp/)
+* [How to run Træfik as a non-root user ? Part 1](https://medium.com/@zepouet/how-to-run-tr%C3%A6fik-as-non-privileged-user-4a824bc5cc0)
+* [Traefik & Docker — reverse proxy and much much more](https://medium.com/@lukastosic/traefik-docker-reverse-proxy-and-much-much-more-a39b24b9d959)
+* [Traefik as a dynamic reverse proxy for Docker Swarm](http://jmkhael.io/traefik-as-a-dynamic-reverse-proxy-for-docker-swarm)
+* [Enabling HTTPS termination in Traefik](http://niels.nu/blog/2017/traefik-https-letsencrypt.html)
+* [How to run encrypted Windows websites with Docker and Traefik](https://stefanscherer.github.io/how-to-run-encrypted-windows-websites-with-docker-and-traefik/)
+* [Kubernetes, Ingress controllers and Traefik](https://hackernoon.com/kubernetes-ingress-controllers-and-traefik-a32648a4ae95)
+* :tr: [Traefik Proxy Temelleri (Fundamentals of Traefik Proxy)](https://www.gurayyildirim.com.tr/traefik-proxy-temelleri-1288.html)
+* :tr: [Traefik ile sunucu yük dağılımı (Load balancing) (Server load distribution with Traefik)](http://www.salihk.info/traefik-ile-sunucu-yuk-dagilimiload-balancing)
+* [Using Traefik with TLS on Kubernetes](https://patrick.easte.rs/post/traefik-tls-k8s/)
+* [Using Traefik with Rancher Cattle](http://rancher.com/setting-up-traefik-as-a-dynamically-configured-proxy-and-load-balancer)
+* [Dockerizing GitLab Review Apps](https://about.gitlab.com/2017/07/11/dockerizing-review-apps/)
+* [Using Traefik as your load-balancer in Docker Swarm with Let's Encrypt](https://jmaitrehenry.ca/2017/12/15/using-traefik-with-docker-swarm-and-consul-as-your-load-balancer/)
+* [Traefik HA Helm chart with Let's Encrypt on Kubernetes](https://blog.deimos.fr/2018/01/23/traefik-ha-helm-chart-with-le-on-k8s/)
+* [Deploying multiple Traefik Ingresses with LetsEncrypt HTTPS certificates on Kubernetes](https://medium.com/p/multiple-traefik-ingresses-with-letsencrypt-https-certificates-on-kubernetes-b590550280cf)
+* [Using Traefik for enabling canary deployments on kubernetes](https://tasdikrahman.me/2018/10/25/canary-deployments-on-AWS-and-kubernetes-using-traefik/)
+* [Deploying a containerized JupyterHub server with Docker](https://opendreamkit.org/2018/10/17/jupyterhub-docker/)
 
 ## Goodies
 * Traefik t-shirt: https://teespring.com/traefik
