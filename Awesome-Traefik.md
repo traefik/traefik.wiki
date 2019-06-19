@@ -25,7 +25,6 @@ This wiki is open to editing by any member of the Traefik community with a Githu
 * Kubernetes Traefik Helm chart: https://github.com/kubernetes/charts/tree/master/stable/traefik
 * Ansible role for Traefik: https://github.com/kibatic/ansible-traefik
 * Chef cookbook for Traefik: https://github.com/redguide/traefik
-* Puppet module for Traefik: https://github.com/praekeltfoundation/puppet-traefik
 * Brew Formula for Traefik: https://github.com/Homebrew/homebrew-core/blob/master/Formula/traefik.rb
 * Automated Kubernetes deployment with Traefik ingress controller: https://github.com/kubenow/KubeNow
 * Docker Swarm mode with Traefik: cluster setup in 20 minutes, tutorials, and configurations: https://dockerswarm.rocks
