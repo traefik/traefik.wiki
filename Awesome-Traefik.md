@@ -52,3 +52,4 @@ This wiki is open to editing by any member of the Traefik community with a Githu
 * [Deploying multiple Traefik Ingresses with LetsEncrypt HTTPS certificates on Kubernetes](https://medium.com/p/multiple-traefik-ingresses-with-letsencrypt-https-certificates-on-kubernetes-b590550280cf)
 * [Using Traefik for enabling canary deployments on kubernetes](https://tasdikrahman.me/2018/10/25/canary-deployments-on-AWS-and-kubernetes-using-traefik/)
 * [Deploying a containerized JupyterHub server with Docker](https://opendreamkit.org/2018/10/17/jupyterhub-docker/)
+* [Building a scalable, highly available, and portable web server](https://sdan.xyz/sd2)
