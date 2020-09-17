@@ -13,6 +13,7 @@ This wiki is open to editing by any member of the Traefik community with a Githu
 * NETBEARS: [How to deploy a Traefik Load Balancer in AWS to create hosts (FQDN) for development applications launched in ECS based on application name and tags](https://netbears.com/blog/traefik-cluster-ecs/)
 * NETBEARS: [How to deploy Traefik as Ingress in a cross cloud Kubernetes federation](https://netbears.com/blog/cross-cloud-kubernetes-cluster-of-clusters/)
 * [How to set up a Docker Swarm mode cluster with Traefik as the main Proxy Load Balancer to enable HTTPS and HTTP2 in your applications](https://medium.com/@tiangolo/docker-swarm-mode-and-traefik-for-a-https-cluster-20328dba6232)
+* [Setup Traefik with Pomerium the Forward Auth Proxy on Kubernetes with Helm](https://github.com/8gears/Traefik-with-Pomerium-Forward-Auth-and-Proxy-on-Kubernetes-with-Helm)
 
 ## Videos
 
