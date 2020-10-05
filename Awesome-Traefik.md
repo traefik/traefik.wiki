@@ -7,7 +7,7 @@ This wiki is open to editing by any member of the Traefik community with a Githu
 
 ## Tutorials
 
-* Traefik Training💲: [Traefik Training](https://www.thebyte.io/traefik-training)
+* Traefik Training💲: [TheByte Traefik Training](https://www.thebyte.io/traefik-training)
 * Katacoda: [Load Balance Containers using Traefik](https://www.katacoda.com/courses/traefik/deploy-load-balancer)
 * Play with Docker: http://training.play-with-docker.com/traefik-load-balancing
 * DigitalOcean: [How to Use Traefik as a Reverse Proxy for Docker Containers on Ubuntu 16.04](https://www.digitalocean.com/community/tutorials/how-to-use-traefik-as-a-reverse-proxy-for-docker-containers-on-ubuntu-16-04)
