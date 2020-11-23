@@ -31,6 +31,7 @@ This wiki is open to editing by any member of the Traefik community with a Githu
 * Automated Kubernetes deployment with Traefik ingress controller: https://github.com/kubenow/KubeNow
 * Docker Swarm mode with Traefik: cluster setup in 20 minutes, tutorials, and configurations: https://dockerswarm.rocks
 * Treafik certs dumper: https://github.com/ldez/traefik-certs-dumper/
+* PHP Traefik Http Provider: https://github.com/stormbyte/traefik-http-provider
 
 ## Blog posts
 
