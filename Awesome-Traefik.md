@@ -32,6 +32,7 @@ This wiki is open to editing by any member of the Traefik community with a Githu
 * Docker Swarm mode with Traefik: cluster setup in 20 minutes, tutorials, and configurations: https://dockerswarm.rocks
 * Treafik certs dumper: https://github.com/ldez/traefik-certs-dumper/
 * PHP Traefik Http Provider: https://github.com/stormbyte/traefik-http-provider
+* Google Kubernetes Engine for 10$ a month using [traefik](https://github.com/nufailtd/terraform-budget-gcp/tree/main/modules/traefik-vm): https://github.com/nufailtd/terraform-budget-gcp
 
 ## Blog posts
 
@@ -57,3 +58,4 @@ This wiki is open to editing by any member of the Traefik community with a Githu
 * [Deploying a containerized JupyterHub server with Docker](https://opendreamkit.org/2018/10/17/jupyterhub-docker/)
 * [Building a scalable, highly available, and portable web server](https://sdan.xyz/sd2)
 * [Deploy traefik, prometheus, grafana, portainer and oauth2_proxy with docker-compose](https://alex.thom.ae/2020/01/12/deploy-traefik-prometheus-grafana-oauth2_proxy-docker-compose/)
+* [Using Traefik as Loadbalancer to run Google Cloud on 10$ a month ](https://nufailtd.github.io/budget-gcp/)
