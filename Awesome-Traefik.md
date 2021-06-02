@@ -58,3 +58,5 @@ This wiki is open to editing by any member of the Traefik community with a Githu
 * [Deploying a containerized JupyterHub server with Docker](https://opendreamkit.org/2018/10/17/jupyterhub-docker/)
 * [Deploy traefik, prometheus, grafana, portainer and oauth2_proxy with docker-compose](https://alex.thom.ae/2020/01/12/deploy-traefik-prometheus-grafana-oauth2_proxy-docker-compose/)
 * [Using Traefik as Loadbalancer to run Google Cloud on 10$ a month ](https://nufailtd.github.io/budget-gcp/)
+* [Traefik in actions. The Cloud Native Edge Router](https://blog.yongweilun.me/traefik-in-actions-the-cloud-native-edge-router)
+* [Auto TLS with cert-manager and Traefik](https://blog.yongweilun.me/auto-tls-with-cert-manager-and-traefik)
