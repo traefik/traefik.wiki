@@ -9,7 +9,6 @@ This wiki is open to editing by any member of the Traefik community with a Githu
 
 * Traefik Training💲: [TheByte Traefik Training](https://www.thebyte.io/traefik-training)
 * Katacoda: [Load Balance Containers using Traefik](https://www.katacoda.com/courses/traefik/deploy-load-balancer)
-* Play with Docker: http://training.play-with-docker.com/traefik-load-balancing
 * DigitalOcean: [How to Use Traefik as a Reverse Proxy for Docker Containers on Ubuntu 16.04](https://www.digitalocean.com/community/tutorials/how-to-use-traefik-as-a-reverse-proxy-for-docker-containers-on-ubuntu-16-04)
 * NETBEARS: [How to deploy a Traefik Load Balancer in AWS to create hosts (FQDN) for development applications launched in ECS based on application name and tags](https://netbears.com/blog/traefik-cluster-ecs/)
 * NETBEARS: [How to deploy Traefik as Ingress in a cross cloud Kubernetes federation](https://netbears.com/blog/cross-cloud-kubernetes-cluster-of-clusters/)
@@ -51,7 +50,7 @@ This wiki is open to editing by any member of the Traefik community with a Githu
 * [Using Traefik with TLS on Kubernetes](https://patrick.easte.rs/post/traefik-tls-k8s/)
 * [Using Traefik with Rancher Cattle](http://rancher.com/setting-up-traefik-as-a-dynamically-configured-proxy-and-load-balancer)
 * [Dockerizing GitLab Review Apps](https://about.gitlab.com/2017/07/11/dockerizing-review-apps/)
-* [Using Traefik as your load-balancer in Docker Swarm with Let's Encrypt](https://jmaitrehenry.ca/2017/12/15/using-traefik-with-docker-swarm-and-consul-as-your-load-balancer/)
+* [Using Traefik as your load-balancer in Docker Swarm with Let's Encrypt](https://jmaitrehenry.ca/using-traefik-with-docker-swarm-and-consul-as-your-load-balancer/)
 * [Traefik HA Helm chart with Let's Encrypt on Kubernetes](https://blog.deimos.fr/2018/01/23/traefik-ha-helm-chart-with-le-on-k8s/)
 * [Deploying multiple Traefik Ingresses with LetsEncrypt HTTPS certificates on Kubernetes](https://medium.com/p/multiple-traefik-ingresses-with-letsencrypt-https-certificates-on-kubernetes-b590550280cf)
 * [Using Traefik for enabling canary deployments on kubernetes](https://tasdikrahman.me/2018/10/25/canary-deployments-on-AWS-and-kubernetes-using-traefik/)
