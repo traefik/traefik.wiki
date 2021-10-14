@@ -14,6 +14,7 @@ This wiki is open to editing by any member of the Traefik community with a Githu
 * NETBEARS: [How to deploy Traefik as Ingress in a cross cloud Kubernetes federation](https://netbears.com/blog/cross-cloud-kubernetes-cluster-of-clusters/)
 * [How to set up a Docker Swarm mode cluster with Traefik as the main Proxy Load Balancer to enable HTTPS and HTTP2 in your applications](https://medium.com/@tiangolo/docker-swarm-mode-and-traefik-for-a-https-cluster-20328dba6232)
 * [Setup Traefik with Pomerium the Forward Auth Proxy on Kubernetes with Helm](https://github.com/8gears/Traefik-with-Pomerium-Forward-Auth-and-Proxy-on-Kubernetes-with-Helm)
+* [Traefik as a dynamic reverse proxy for ReadyAPI VirtServers](https://github.com/saravanan30erd/traefik-readyapi-virtserver)
 
 ## Videos
 
@@ -31,6 +32,7 @@ This wiki is open to editing by any member of the Traefik community with a Githu
 * Docker Swarm mode with Traefik: cluster setup in 20 minutes, tutorials, and configurations: https://dockerswarm.rocks
 * Treafik certs dumper: https://github.com/ldez/traefik-certs-dumper/
 * PHP Traefik Http Provider: https://github.com/stormbyte/traefik-http-provider
+* Traefik Http Provider using Python Flask: https://github.com/saravanan30erd/traefik-readyapi-virtserver 
 * Google Kubernetes Engine for 10$ a month using [traefik](https://github.com/nufailtd/terraform-budget-gcp/tree/main/modules/traefik-vm): https://github.com/nufailtd/terraform-budget-gcp
 
 ## Blog posts
