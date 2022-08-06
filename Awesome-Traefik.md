@@ -65,8 +65,8 @@ This wiki is open to editing by any member of the Traefik community with a Githu
 * [Simplified Service Deployments with Traefik Proxy and Tor](https://traefik.io/blog/simplified-service-deployments-with-traefik-proxy-and-tor/)
 
 ## Traefik Self Hosted Collections
-* [Treafik Portainer ready collection](https://github.com/PAPAMICA/docker-compose-collection/)
-* [A collection of self hosted apps](https://github.com/BaptisteBdn/docker-selfhosted-apps/)
+* [Traefik Portainer ready collection](https://github.com/PAPAMICA/docker-compose-collection/)
+* [A collection of self hosted apps with Traefik](https://github.com/BaptisteBdn/docker-selfhosted-apps/)
 * [Traefik Turkey with all the stuffing collection](https://github.com/traefikturkey/onramp/)
-* [Megadocker uses Treafik](https://github.com/VirtualEstatePlanner/MegaDocker/)
-* [Treafik collection](https://github.com/SimonHaas/homeserver/)
+* [Megadocker generator using Traefik](https://github.com/VirtualEstatePlanner/MegaDocker/)
+* [Traefik SimonHaas collection](https://github.com/SimonHaas/homeserver/)
