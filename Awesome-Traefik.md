@@ -63,3 +63,10 @@ This wiki is open to editing by any member of the Traefik community with a Githu
 * [Traefik in actions. The Cloud Native Edge Router](https://blog.yongweilun.me/traefik-in-actions-the-cloud-native-edge-router)
 * [Auto TLS with cert-manager and Traefik](https://blog.yongweilun.me/auto-tls-with-cert-manager-and-traefik)
 * [Simplified Service Deployments with Traefik Proxy and Tor](https://traefik.io/blog/simplified-service-deployments-with-traefik-proxy-and-tor/)
+
+## Traefik Self Hosted Collections
+* [Treafik Portainer ready collection](https://github.com/PAPAMICA/docker-compose-collection/)
+* [A collection of self hosted apps](https://github.com/BaptisteBdn/docker-selfhosted-apps/)
+* [Traefik Turkey with all the stuffing collection](https://github.com/traefikturkey/onramp/)
+* [Megadocker uses Treafik](https://github.com/VirtualEstatePlanner/MegaDocker/)
+* [Treafik collection](https://github.com/SimonHaas/homeserver/)
