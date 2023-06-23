@@ -63,6 +63,7 @@ This wiki is open to editing by any member of the Traefik community with a Githu
 * [Traefik in actions. The Cloud Native Edge Router](https://blog.yongweilun.me/traefik-in-actions-the-cloud-native-edge-router)
 * [Auto TLS with cert-manager and Traefik](https://blog.yongweilun.me/auto-tls-with-cert-manager-and-traefik)
 * [Simplified Service Deployments with Traefik Proxy and Tor](https://traefik.io/blog/simplified-service-deployments-with-traefik-proxy-and-tor/)
+* [How To Use Basecamp’s MRSK With AWS and GitHub](https://jetrockets.com/blog/how-to-use-basecamp-s-mrsk-with-aws-and-github)
 
 ## Traefik Self Hosted Collections
 * [Traefik Portainer ready collection](https://github.com/PAPAMICA/docker-compose-collection/)
