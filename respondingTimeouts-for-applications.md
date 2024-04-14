@@ -19,7 +19,7 @@ Due to [CVE-2024-28869](https://github.com/traefik/traefik/security/advisories/G
 | [Kafka](https://kafka.apache.org/)           | 0           | Distributed event streaming platform that uses long-lived connections.     |
 | [Grafana](https://grafana.com/)         | 300s        | Analytics and monitoring platform; may need longer timeouts for queries.   |
 | [Audiobookshelf](https://github.com/advplyr/audiobookshelf)  | 0           | App constantly reconnects, is unable to reliably save a book on the device unless set to zero.   |
-| [HomeAssistant](https://github.com/home-assistant)  | 300           | Frontend app constantly reconnects, is unable to reliably see camera feed or status of a device.   |
+| [Home Assistant](https://github.com/home-assistant)  | 300           | Frontend app constantly reconnects, is unable to reliably see camera feed or status of a device.   |
 
 ## Specific Application Notes
 
