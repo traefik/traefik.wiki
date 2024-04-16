@@ -2,7 +2,7 @@
 
 ## Why
 
-Due to [CVE-2024-28869](https://github.com/traefik/traefik/security/advisories/GHSA-4vwx-54mw-vqfw) there have been changes made to the long standing behaviour of Traefik as a mitigation for the risk posed. Because of this, applications or services provided via Traefik will be impacted. The [readTimeout documentation](https://doc.traefik.io/traefik/routing/entrypoints/#respondingtimeouts) shows (currently) a default of 60 seconds which will work for many applications out of the box, but you may notice a higher rate of edge-case style issues.
+Due to [CVE-2024-28869](https://github.com/traefik/traefik/security/advisories/GHSA-4vwx-54mw-vqfw) there have been changes made to the long standing behaviour of Traefik as a mitigation for the risk posed. Because of this, applications or services provided via Traefik will be impacted. The [readTimeout documentation](https://doc.traefik.io/traefik/routing/entrypoints/#respondingtimeouts) shows (currently) a default of 60 seconds may work for many applications out of the box, but you may need to adapt accordingly.
 
 | Application     | readTimeout | Notes                                                                      |
 |-----------------|-------------|----------------------------------------------------------------------------|
