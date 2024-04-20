@@ -10,6 +10,7 @@ Due to [CVE-2024-28869](https://github.com/traefik/traefik/security/advisories/G
 | [Portainer](https://www.portainer.io/)       | 0           | Container management tool; needs a constant connection for monitoring.     |
 | PostgreSQL      | 0           | Database; often requires persistent connections for transactions.          |
 | Redis           | 0           | In-memory data structure store; benefits from persistent connections.      |
+| Dovecot         | 0           | IMAP/POP3 server. Clients reading many and/or large messages easily hit any timeout |
 | NGINX           | 60s         | Web server and reverse proxy. Default timeout is usually adequate.         |
 | Apache HTTP Server | 60s      | Popular web server; can usually handle the default timeout setting.       |
 | Node.js         | 120s        | Runtime environment for JavaScript applications; timeout will need to be adjusted for your app.  |
